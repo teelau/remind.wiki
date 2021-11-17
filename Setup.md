@@ -1,3 +1,3 @@
 Windows setup
 
-1. Enable hardware virtualization in BIOS
+1. Download and install Docker
