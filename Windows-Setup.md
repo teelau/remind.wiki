@@ -1,0 +1,1 @@
+1. Enable hardware virtualization in BIOS
